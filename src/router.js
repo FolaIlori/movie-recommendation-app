@@ -1,5 +1,5 @@
 import { createRouter, createWebHistory } from 'vue-router';
-import MoviePage from '@/HomePage.vue/'; 
+import MoviePage from '@/HomePage.vue'; 
 import ProfilePage from '@/ProfilePage.vue';
 import ReccomendedPage from '@/ReccomendedPage.vue';
 const routes = [
