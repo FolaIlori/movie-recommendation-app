@@ -135,6 +135,7 @@
               overview: movie.overview,
               poster: movie.poster_path ? `https://image.tmdb.org/t/p/w500${movie.poster_path}` : '',
               rating: movie.vote_average,
+              releaseDate: movie.release_date,
             }));
           })
           .catch(error => {
