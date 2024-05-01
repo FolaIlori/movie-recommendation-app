@@ -1,7 +1,7 @@
 import { createRouter, createWebHistory } from 'vue-router';
 import MoviePage from '@/HomePage.vue'; 
 import ProfilePage from '@/ProfilePage.vue';
-import RecomendedPage from '@/ReccomendedPage.vue';
+import RecommendedPage from '@/RecommendedPage.vue';
 const routes = [
   {
     path: '/',
@@ -14,9 +14,9 @@ const routes = [
     component: MoviePage,
   },
   {
-    path: '/RecomendedPage',
-    name: 'RecomendedPage',
-    component: RecomendedPage,
+    path: '/RecommendedPage',
+    name: 'RecommendedPage',
+    component: RecommendedPage,
   }
 ];
 

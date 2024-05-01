@@ -111,7 +111,7 @@
         <div class="col-12">
           <nav class="nav justify-content-center">
             <router-link to="/HomePage" class="nav-link" active-class="active">Home</router-link>
-            <router-link to="/ReccomendedPage" class="nav-link" active-class="active">Recommended</router-link>
+            <router-link to="/RecommendedPage" class="nav-link" active-class="active">Recommended</router-link>
             <router-link to="/" class="nav-link" active-class="active" exact>Profile</router-link>
           </nav>
         </div>
