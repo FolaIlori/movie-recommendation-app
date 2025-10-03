@@ -1,2 +1,2 @@
-const apiKey = "b6ebdff042ec1e577cd7d61b7cab07d3";
+const apiKey = "YOUR_TMDB_KEY_HERE";
 export default apiKey;
